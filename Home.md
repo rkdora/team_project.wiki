@@ -4,4 +4,3 @@ I'm Ryuto.
 
 I'm Okudo.
 
-I'm Kazuma
